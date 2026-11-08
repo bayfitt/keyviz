@@ -36,7 +36,7 @@ export function Visualization() {
     <div className="sticky-indicators" aria-live="polite" aria-label="Active modifier keys">
       {modifiers.map(({ key, state }) => (
         <div
-          className={`sticky-indicator sticky-indicator--${state}`}
+          className={`sticky-indicator sticky-indicator--${key.toLowerCase()} sticky-indicator--${state}`}
           key={key}
           aria-label={`${labels[key].name}: ${state}`}
           title={`${labels[key].name}: ${state}`}

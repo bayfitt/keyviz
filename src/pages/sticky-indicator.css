@@ -18,11 +18,15 @@
   place-items: center;
   width: 42px;
   height: 42px;
-  color: rgb(170 173 179);
+  color: var(--modifier-color);
   font-family: "Segoe UI Symbol", "Segoe UI", sans-serif;
 }
 
-.sticky-indicator--locked { color: white; }
+.sticky-indicator--shift { --modifier-color: #82baff; --modifier-locked-color: #d1e7ff; }
+.sticky-indicator--ctrl { --modifier-color: #78dba4; --modifier-locked-color: #ccffdf; }
+.sticky-indicator--alt { --modifier-color: #f4c55e; --modifier-locked-color: #ffebaa; }
+.sticky-indicator--win { --modifier-color: #d5a5ff; --modifier-locked-color: #f2ddff; }
+.sticky-indicator--locked { color: var(--modifier-locked-color); }
 .sticky-indicator__symbol { font-family: "Segoe UI", sans-serif; font-size: 19px; font-weight: 600; line-height: 1; }
 .sticky-indicator__symbol--shift { font-family: "Segoe UI Symbol", sans-serif; font-size: 34px; font-weight: 400; }
 .sticky-indicator__windows { width: 27px; height: 27px; }

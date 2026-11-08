@@ -7,6 +7,7 @@
                 "alwaysOnTop": true,
                 "skipTaskbar": true,
                 "decorations": false,
+                "shadow": false,
                 "titleBarStyle": "Overlay",
                 "hiddenTitle": true,
                 "transparent": true,
@@ -21,7 +22,12 @@
         ]
     },
     "bundle": {
+        "targets": ["nsis"],
         "windows": {
+            "nsis": {
+                "installMode": "perMachine",
+                "installerHooks": "./systemwide-hooks.nsh"
+            },
             "wix": {
                 "dialogImagePath": "./wix/dialog-image.png",
                 "bannerPath": "./wix/banner.png"
